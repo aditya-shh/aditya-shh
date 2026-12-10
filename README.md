@@ -1,104 +1,104 @@
  <div align="center">
-  <img src="https://github.com/aditya-shh.png" width="130" alt="Aditya Raj Shah" />
-  <h1>Aditya Raj Shah</h1>
-  <p>
-    <b>Full-Stack Developer</b> · <b>PERN Stack</b> · <b>DevOps Enthusiast</b>
-  </p>
-  <p>
-    <a href="https://github.com/aditya-shh">GitHub</a> ·
-    <a href="https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/">LinkedIn</a> ·
-    <a href="mailto:adityaraj.shh@gmail.com">Email</a>
-  </p>
+  <img src="https://github.com/aditya-shh.png" width="135" alt="Aditya Raj Shah" />
+</div>
+
+<h1 align="center">Aditya Raj Shah</h1>
+
+<div align="center">
+  <samp>Full-Stack Developer · PERN Stack · DevOps Enthusiast</samp>
+  <br/><br/>
+  <a href="https://github.com/aditya-shh">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/">LinkedIn</a> ·
+  <a href="mailto:adityaraj.shh@gmail.com">Email</a>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Location-Nepal-161b22?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20DevOps-161b22?style=flat-square" />
 </div>
 
 ---
 
-### About
+### `01 / About me`
 
-Computer engineering student at NCIT who enjoys building web applications and learning how things work behind the scenes.
+I'm a computer engineering student at NCIT who enjoys building web applications and understanding what happens behind the scenes.
 
-Currently focused on full-stack development, backend engineering, databases, and DevOps.
+I work mainly with the PERN stack and have been exploring Linux, Docker, CI/CD, and cloud infrastructure.
 
-- Building applications with React, Node.js and PostgreSQL.
-- Working with REST APIs, authentication and databases.
-- Learning Linux, Docker and CI/CD.
-- Exploring cloud infrastructure and deployment.
+- Building full-stack applications and REST APIs.
+- Working with PostgreSQL, Redis, and backend systems.
+- Learning containerization and deployment workflows.
+- Interested in backend engineering and DevOps.
 
 ---
 
-### Tech stack
+### `02 / Tech stack`
 
 **Frontend**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript)
-![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react)
-![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css3)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-161b22?style=flat-square&logo=tailwindcss)
+<p>
+  <img src="https://skillicons.dev/icons?i=js,react,html,css,tailwind" alt="Frontend technologies" />
+</p>
 
 **Backend & databases**
 
-![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs)
-![Express](https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql)
-![Redis](https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis)
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,redis" alt="Backend technologies" />
+</p>
 
-**DevOps & tools**
+**DevOps & development tools**
 
-![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux)
-![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker)
-![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161b22?style=flat-square&logo=githubactions)
-![Postman](https://img.shields.io/badge/Postman-161b22?style=flat-square&logo=postman)
-![VS Code](https://img.shields.io/badge/VS_Code-161b22?style=flat-square&logo=visualstudiocode)
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,docker,githubactions,git,github,vscode,postman" alt="Development tools" />
+</p>
 
 ---
 
-### Currently learning
+### `03 / Currently learning`
 
 ```text
-Linux          Learning
-Docker         Learning
-CI/CD          Learning
-AWS            Exploring
-Kubernetes     Next
-Terraform      Next
+LINUX           ████████░░
+DOCKER          ██████░░░░
+CI/CD           █████░░░░░
+AWS             EXPLORING
+KUBERNETES      ON THE ROADMAP
+TERRAFORM       ON THE ROADMAP
 ```
 
 ---
 
-### Selected projects
+### `04 / Selected projects`
 
-| Project | Description |
-|:---|:---|
+| Project | What it does |
+|:--|:--|
 | **BidHive** | Online auction marketplace for the Nepali market. |
 | **Energetic Nepal** | Business management system for construction operations. |
 | **QueueCare** | Hospital queue management system concept. |
-| **QR Code Generator** | QR code generation web application. |
+| **QR Code Generator** | Web-based QR code generation application. |
+
+More projects and source code are available in my repositories.
 
 ---
 
-### GitHub statistics
+### `05 / GitHub activity`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aditya-shh&show_icons=true&theme=github_dark&hide_border=true" height="160" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-shh&layout=compact&theme=github_dark&hide_border=true" height="160" alt="Top languages" />
+  <img src="./profile/stats.svg" height="165" alt="GitHub statistics" />
+  <img src="./profile/top-langs.svg" height="165" alt="Most used languages" />
 </div>
 
 ---
 
-### Connect
+### `06 / Find me`
 
 <div align="center">
   <a href="https://github.com/aditya-shh">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:adityaraj.shh@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <br/><br/>
-  <sub>Keep building. Keep learning. Keep shipping.</sub>
+  <samp>Building things, one commit at a time.</samp>
 </div>
