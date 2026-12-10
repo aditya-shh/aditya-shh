@@ -1,19 +1,20 @@
- <div align="center">
-  <img src="https://github.com/aditya-shh.png" width="135" alt="Aditya Raj Shah" />
-</div>
 
 <h1 align="center">Aditya Raj Shah</h1>
 
-<div align="center">
+<p align="center">
   <samp>Full-Stack Developer · PERN Stack · DevOps Enthusiast</samp>
-  <br/><br/>
+</p>
+
+<p align="center">
   <a href="https://github.com/aditya-shh">GitHub</a> ·
   <a href="https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/">LinkedIn</a> ·
   <a href="mailto:adityaraj.shh@gmail.com">Email</a>
-  <br/><br/>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Location-Nepal-161b22?style=flat-square" />
   <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20DevOps-161b22?style=flat-square" />
-</div>
+</p>
 
 ---
 
@@ -35,19 +36,19 @@ I work mainly with the PERN stack and have been exploring Linux, Docker, CI/CD, 
 **Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,react,html,css,tailwind" alt="Frontend technologies" />
+  <img src="https://skillicons.dev/icons?i=js,react,html,css,tailwind" />
 </p>
 
 **Backend & databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,redis" alt="Backend technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,redis" />
 </p>
 
-**DevOps & development tools**
+**DevOps & tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,docker,githubactions,git,github,vscode,postman" alt="Development tools" />
+  <img src="https://skillicons.dev/icons?i=linux,docker,githubactions,git,github,vscode,postman" />
 </p>
 
 ---
@@ -55,41 +56,45 @@ I work mainly with the PERN stack and have been exploring Linux, Docker, CI/CD, 
 ### `03 / Currently learning`
 
 ```text
-LINUX           ████████░░
-DOCKER          ██████░░░░
-CI/CD           █████░░░░░
-AWS             EXPLORING
-KUBERNETES      ON THE ROADMAP
-TERRAFORM       ON THE ROADMAP
+LINUX           Learning
+DOCKER          Learning
+CI/CD           Exploring
+AWS             Exploring
+KUBERNETES      Roadmap
+TERRAFORM       Roadmap
 ```
 
 ---
 
 ### `04 / Selected projects`
 
-| Project | What it does |
-|:--|:--|
+| Project | Description |
+| :--- | :--- |
 | **BidHive** | Online auction marketplace for the Nepali market. |
 | **Energetic Nepal** | Business management system for construction operations. |
 | **QueueCare** | Hospital queue management system concept. |
 | **QR Code Generator** | Web-based QR code generation application. |
 
-More projects and source code are available in my repositories.
+Explore my repositories for more projects and source code.
 
 ---
 
-### `05 / GitHub activity`
+### `05 / GitHub statistics`
 
-<div align="center">
-  <img src="./profile/stats.svg" height="165" alt="GitHub statistics" />
-  <img src="./profile/top-langs.svg" height="165" alt="Most used languages" />
-</div>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=aditya-shh&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aditya-shh&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=aditya-shh&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
 ---
 
-### `06 / Find me`
+### `06 / Connect`
 
-<div align="center">
+<p align="center">
   <a href="https://github.com/aditya-shh">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -99,6 +104,8 @@ More projects and source code are available in my repositories.
   <a href="mailto:adityaraj.shh@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <br/><br/>
+</p>
+
+<p align="center">
   <samp>Building things, one commit at a time.</samp>
-</div>
+</p>
