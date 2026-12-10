@@ -1,36 +1,15 @@
- <p align="center">
-  <img src="https://github.com/aditya-shh.png" width="160" height="160" alt="Aditya Raj Shah" />
-</p>
-
-<h1 align="center">Aditya Raj Shah</h1>
-
-<p align="center">
-  <code>Full-Stack Developer</code> · <code>PERN Stack</code> · <code>DevOps Enthusiast</code>
-</p>
-
-<p align="center">
-  <a href="https://github.com/aditya-shh">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/">LinkedIn</a> ·
-  <a href="mailto:adityaraj.shh@gmail.com">Email</a>
-</p>
-
----
-
-I like building things for the web, figuring out how systems work behind the scenes, and learning how to ship software properly.
-
-Currently studying at NCIT and spending most of my time working with JavaScript, backend development, Linux, and DevOps.
+&#x20;\<table>   \<tr>     \<td width="180" align="center" valign="middle">       \<img src="[https://github.com/aditya-shh.png](https://github.com/aditya-shh.png)" width="150" style="border-radius:50%;" alt="Aditya Raj Shah" />     \</td>     \<td valign="middle">       \<h1>Hey, I'm Aditya Raj Shah 👋\</h1>       \<h3>Full-Stack Developer | PERN Stack | DevOps Enthusiast\</h3>       \<p>         Building web applications, exploring backend systems, and learning how to take software from development to production.       \</p>       \<p>         🎓 NCIT Student\<br/>         💻 React · Node.js · PostgreSQL\<br/>         ⚙️ Linux · Docker · CI/CD       \</p>       \<a href="[https://github.com/aditya-shh](https://github.com/aditya-shh)">GitHub\</a> ·       \<a href="[https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/](https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/)">LinkedIn\</a> ·       \<a href="mailto\:adityaraj.shh\@gmail.com">Email\</a>     \</td>   \</tr> \</table>
 
 ---
 
 ### `$ whoami`
 
-- 🎓 BE Computer Engineering student at NCIT
-- 💻 Building full-stack applications with React, Node.js & PostgreSQL
-- ⚙️ Exploring Linux, Docker, CI/CD & cloud infrastructure
-- 🗄️ Interested in backend systems, databases & system design
-- 🌱 Always learning something new
+- Interested in full-stack development and backend engineering.
+- Building practical applications using the PERN stack.
+- Exploring DevOps, cloud infrastructure, and automation.
+- Currently learning Linux, Docker, and CI/CD.
 
----
+
 
 ### Tech stack
 
