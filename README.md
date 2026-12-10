@@ -1,87 +1,96 @@
-# Hi, I'm Aditya Raj Shah 👋
+# Aditya Raj Shah
 
-### Full-Stack Developer | PERN Stack | Learning DevOps & Cloud
+`Full-Stack Developer` · `PERN Stack` · `DevOps Enthusiast`
 
-I'm a software developer focused on building practical, scalable web applications and expanding my skills into DevOps, cloud infrastructure, and deployment automation.| Student at NCIT
+I like building things for the web, figuring out how systems work behind the scenes, and learning how to ship software properly.
 
----
-
-## About Me
-
-- 💻 Building full-stack applications with React, Node.js, Express, and PostgreSQL
-- 🗄️ Working with PostgreSQL and Redis
-- 🌱 Currently learning Linux, Docker, CI/CD, and cloud technologies
-- ⚙️ Interested in backend engineering, DevOps, and scalable systems
-- 🚀 Building real-world projects instead of only tutorial projects
-- 🌍 Long-term goal: Full-Stack / DevOps Engineer
+Currently studying at NCIT and spending most of my time working with JavaScript, backend development, Linux, and DevOps.
 
 ---
 
-## Tech Stack
+### `$ whoami`
 
-### Languages & Frontend
-
-![JavaScript](https://img.shields.io/badge/JavaScript-000?style=flat-square&logo=javascript)
-![React](https://img.shields.io/badge/React-000?style=flat-square&logo=react)
-![HTML5](https://img.shields.io/badge/HTML5-000?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-000?style=flat-square&logo=css3)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-000?style=flat-square&logo=tailwindcss)
-
-### Backend & Database
-
-![Node.js](https://img.shields.io/badge/Node.js-000?style=flat-square&logo=node.js)
-![Express.js](https://img.shields.io/badge/Express.js-000?style=flat-square&logo=express)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=flat-square&logo=postgresql)
-![Redis](https://img.shields.io/badge/Redis-000?style=flat-square&logo=redis)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-000?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-000?style=flat-square&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-000?style=flat-square&logo=visualstudiocode)
-![Postman](https://img.shields.io/badge/Postman-000?style=flat-square&logo=postman)
+- 🎓 BE Computer Engineering student at NCIT
+- 💻 Building full-stack applications with React, Node.js & PostgreSQL
+- ⚙️ Exploring Linux, Docker, CI/CD & cloud infrastructure
+- 🗄️ Interested in backend systems, databases & system design
+- 🌱 Always learning something new
 
 ---
 
-## Currently Learning
+### Tech stack
 
-![Linux](https://img.shields.io/badge/Linux-000?style=flat-square&logo=linux)
-![Docker](https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000?style=flat-square&logo=githubactions)
+**Languages & frontend**
 
-Next on my roadmap:
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript)
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react)
+![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3)
+![Tailwind](https://img.shields.io/badge/Tailwind-0d1117?style=flat-square&logo=tailwindcss)
 
-`AWS` • `Nginx` • `Kubernetes` • `Terraform`
+**Backend & databases**
 
----
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs)
+![Express](https://img.shields.io/badge/Express-0d1117?style=flat-square&logo=express)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql)
+![Redis](https://img.shields.io/badge/Redis-0d1117?style=flat-square&logo=redis)
 
-## Featured Projects
+**DevOps & tools**
 
-I'm currently building projects around:
-
-- Full-stack PERN applications
-- Inventory and business management systems
-- REST APIs and authentication
-- Dockerized applications
-- CI/CD pipelines
-- Cloud deployment
-
-Detailed project repositories will be pinned below.
-
----
-
-## GitHub Statistics
-
-![Aditya's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aditya-shh&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-shh&layout=compact&hide_border=true)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker)
+![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=flat-square&logo=githubactions)
+![Postman](https://img.shields.io/badge/Postman-0d1117?style=flat-square&logo=postman)
+![VS Code](https://img.shields.io/badge/VS_Code-0d1117?style=flat-square&logo=visualstudiocode)
 
 ---
 
-## Connect With Me
+### Currently exploring
 
-[LinkedIn](https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/) • [Email](mailto:adityaraj.shh@gmail.com)
+```text
+Linux          ████████░░
+Docker         ██████░░░░
+CI/CD          █████░░░░░
+AWS            Learning...
+Kubernetes     On the roadmap
+Terraform      On the roadmap
+```
 
 ---
 
-> Building one project at a time.
+### Selected work
+
+A few things I've been building:
+
+- **BidHive** — Online auction marketplace for the Nepali market.
+- **Energetic Nepal** — Business management system.
+- **QueueCare** — Hospital queue management concept.
+- **QR Code Generator** — QR generation web application.
+
+More projects and source code are available in my repositories.
+
+---
+
+### GitHub activity
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=aditya-shh&theme=github-dark-blue&hide_border=true)](https://github.com/aditya-shh)
+
+---
+
+### Find me around the internet
+
+[LinkedIn](https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/) · [GitHub](https://github.com/aditya-shh) · [Email](mailto:adityaraj.shh@gmail.com)
+
+---
+
+```bash
+while (alive) {
+    learn();
+    build();
+    breakThings();
+    fixThings();
+}
+```
+
+<sub>Made with curiosity and a lot of debugging. · Kathmandu, Nepal</sub>
