@@ -1,6 +1,20 @@
-# Aditya Raj Shah
+ <p align="center">
+  <img src="https://github.com/aditya-shh.png" width="160" height="160" alt="Aditya Raj Shah" />
+</p>
 
-`Full-Stack Developer` · `PERN Stack` · `DevOps Enthusiast`
+<h1 align="center">Aditya Raj Shah</h1>
+
+<p align="center">
+  <code>Full-Stack Developer</code> · <code>PERN Stack</code> · <code>DevOps Enthusiast</code>
+</p>
+
+<p align="center">
+  <a href="https://github.com/aditya-shh">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/">LinkedIn</a> ·
+  <a href="mailto:adityaraj.shh@gmail.com">Email</a>
+</p>
+
+---
 
 I like building things for the web, figuring out how systems work behind the scenes, and learning how to ship software properly.
 
@@ -61,8 +75,6 @@ Terraform      On the roadmap
 
 ### Selected work
 
-A few things I've been building:
-
 - **BidHive** — Online auction marketplace for the Nepali market.
 - **Energetic Nepal** — Business management system.
 - **QueueCare** — Hospital queue management concept.
@@ -81,8 +93,6 @@ More projects and source code are available in my repositories.
 ### Find me around the internet
 
 [LinkedIn](https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/) · [GitHub](https://github.com/aditya-shh) · [Email](mailto:adityaraj.shh@gmail.com)
-
----
 
 ```bash
 while (alive) {
