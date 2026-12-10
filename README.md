@@ -1,85 +1,118 @@
-&#x20;\<table>   \<tr>     \<td width="180" align="center" valign="middle">       \<img src="[https://github.com/aditya-shh.png](https://github.com/aditya-shh.png)" width="150" style="border-radius:50%;" alt="Aditya Raj Shah" />     \</td>     \<td valign="middle">       \<h1>Hey, I'm Aditya Raj Shah 👋\</h1>       \<h3>Full-Stack Developer | PERN Stack | DevOps Enthusiast\</h3>       \<p>         Building web applications, exploring backend systems, and learning how to take software from development to production.       \</p>       \<p>         🎓 NCIT Student\<br/>         💻 React · Node.js · PostgreSQL\<br/>         ⚙️ Linux · Docker · CI/CD       \</p>       \<a href="[https://github.com/aditya-shh](https://github.com/aditya-shh)">GitHub\</a> ·       \<a href="[https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/](https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/)">LinkedIn\</a> ·       \<a href="mailto\:adityaraj.shh\@gmail.com">Email\</a>     \</td>   \</tr> \</table>
+&#x20;\<div align="center">
+&#x20; \<img src="[https://github.com/aditya-shh.png](https://github.com/aditya-shh.png)" width="145" height="145" alt="Aditya Raj Shah" />
+\</div>
+
+\<h1 align="center">Aditya Raj Shah\</h1>
+
+\<div align="center">
+&#x20; \<b>Full-Stack Developer\</b> · \<b>PERN Stack\</b> · \<b>DevOps Enthusiast\</b>
+&#x20; \<br/>\<br/>
+&#x20; \<a href="[https://github.com/aditya-shh](https://github.com/aditya-shh)">GitHub\</a> \&nbsp;·\&nbsp;
+&#x20; \<a href="[https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/](https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/)">LinkedIn\</a> \&nbsp;·\&nbsp;
+&#x20; \<a href="mailto\:adityaraj.shh\@gmail.com">Email\</a>
+\</div>
 
 ---
 
-### `$ whoami`
+\<table>
+\<tr>
+\<td width="62%" valign="middle">
 
-- Interested in full-stack development and backend engineering.
-- Building practical applications using the PERN stack.
-- Exploring DevOps, cloud infrastructure, and automation.
-- Currently learning Linux, Docker, and CI/CD.
+### Hey, I'm Aditya 👋
+
+I'm a computer engineering student at **NCIT**, interested in building web applications and understanding the systems behind them.
+
+Most of my work revolves around full-stack development, backend engineering, databases, and exploring DevOps.
+
+Currently learning how to build, deploy, and maintain applications beyond the local development environment.
+
+\</td> \<td width="38%" valign="middle">
+
+```yaml
+name: Aditya Raj Shah
+location: Nepal
+education: NCIT
+
+focus:
+  - Full-Stack Development
+  - Backend Engineering
+  - DevOps & Cloud
+
+currently_learning:
+  - Linux
+  - Docker
+  - CI/CD
+  - AWS
+```
+
+\</td> \</tr> \</table>
+
+## / tech stack
+
+**Frontend**
 
 
 
-### Tech stack
 
-**Languages & frontend**
+\
 
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript)
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react)
-![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3)
-![Tailwind](https://img.shields.io/badge/Tailwind-0d1117?style=flat-square&logo=tailwindcss)
 
 **Backend & databases**
 
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs)
-![Express](https://img.shields.io/badge/Express-0d1117?style=flat-square&logo=express)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql)
-![Redis](https://img.shields.io/badge/Redis-0d1117?style=flat-square&logo=redis)
+
+
+\
+
 
 **DevOps & tools**
 
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker)
-![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=flat-square&logo=githubactions)
-![Postman](https://img.shields.io/badge/Postman-0d1117?style=flat-square&logo=postman)
-![VS Code](https://img.shields.io/badge/VS_Code-0d1117?style=flat-square&logo=visualstudiocode)
+
+
+
+
+\
+
 
 ---
 
-### Currently exploring
+## / what I'm working on
 
-```text
-Linux          ████████░░
-Docker         ██████░░░░
-CI/CD          █████░░░░░
-AWS            Learning...
-Kubernetes     On the roadmap
-Terraform      On the roadmap
-```
+- Developing full-stack applications with React, Node.js, and PostgreSQL.
+- Building backend APIs, authentication, and database-driven systems.
+- Exploring Linux administration and Docker.
+- Learning CI/CD workflows and cloud deployment.
 
----
+## / selected projects
 
-### Selected work
+| Project               | Description                                             |
+| --------------------- | ------------------------------------------------------- |
+| **BidHive**           | Online auction marketplace for the Nepali market.       |
+| **Energetic Nepal**   | Business management system for construction operations. |
+| **QueueCare**         | Hospital queue management system concept.               |
+| **QR Code Generator** | Web-based QR code generation application.               |
 
-- **BidHive** — Online auction marketplace for the Nepali market.
-- **Energetic Nepal** — Business management system.
-- **QueueCare** — Hospital queue management concept.
-- **QR Code Generator** — QR generation web application.
-
-More projects and source code are available in my repositories.
+Explore my repositories for source code and implementation details.
 
 ---
 
-### GitHub activity
+## / GitHub activity
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=aditya-shh&theme=github-dark-blue&hide_border=true)](https://github.com/aditya-shh)
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=aditya-shh&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=aditya-shh\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" height="165" alt="GitHub statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-shh&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-shh\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" alt="Top languages" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=aditya-shh&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=aditya-shh\&theme=github-dark-blue\&hide_border=true)" width="90%" alt="GitHub contribution streak" /> \</p>
 
 ---
 
-### Find me around the internet
+## / let's connect
 
-[LinkedIn](https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/) · [GitHub](https://github.com/aditya-shh) · [Email](mailto:adityaraj.shh@gmail.com)
+\<p align="center">   \<a href="[https://github.com/aditya-shh](https://github.com/aditya-shh)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/](https://www.linkedin.com/in/aditya-raj-shah-11a8a4440/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:adityaraj.shh\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+\<div align="center">
 
 ```bash
-while (alive) {
-    learn();
-    build();
-    breakThings();
-    fixThings();
-}
+$ echo "Keep building. Keep learning."
 ```
 
-<sub>Made with curiosity and a lot of debugging. · Kathmandu, Nepal</sub>
+\<sub>Building things, one commit at a time. · Kathmandu, Nepal\</sub>
+
+\</div>
